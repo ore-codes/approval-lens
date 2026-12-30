@@ -1,0 +1,6 @@
+version: 1
+environment:
+  packages: [nodejs]
+checks:
+  approval-lens-smoke:
+    cmd: node lens/smoke.cjs
